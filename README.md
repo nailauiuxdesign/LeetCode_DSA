@@ -528,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0412-fizz-buzz](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0441-arranging-coins) |
+| [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 | [0492-construct-the-rectangle](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0492-construct-the-rectangle) |
 | [504-base-7](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/504-base-7) |
 | [0507-perfect-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0507-perfect-number) |
@@ -572,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0401-binary-watch](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0401-binary-watch) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0461-hamming-distance) |
+| [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 | [0476-number-complement](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0476-number-complement) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -809,6 +811,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0397-integer-replacement](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0397-integer-replacement) |
 | [416-partition-equal-subset-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/nailauiuxdesign/LeetCode_DSA/tree/master/0435-non-overlapping-intervals) |
+| [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 | [0466-count-the-repetitions](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0466-count-the-repetitions) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
@@ -1123,6 +1126,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0140-word-break-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0140-word-break-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0397-integer-replacement](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0397-integer-replacement) |
+| [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 | [1013-fibonacci-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1013-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Divide and Conquer
@@ -1522,6 +1526,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0292-nim-game) |
+| [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 ## Nim Game
 |  |
 | ------- |
@@ -1573,4 +1578,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0508-most-frequent-subtree-sum) |
+## Bitmask
+|  |
+| ------- |
+| [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 <!---LeetCode Topics End-->
