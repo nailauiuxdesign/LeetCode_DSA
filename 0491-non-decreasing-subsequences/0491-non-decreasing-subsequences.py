@@ -1,0 +1,20 @@
+class Solution:
+    def findSubsequences(self, nums: list[int]) -> list[list[int]]:
+        result = []
+
+        def backtrack(start, path):
+            if len(path) >= 2:
+                result.append(path[:])
+
+            used = set()
+
+            for i in range(start, len(nums)):
+                if nums[i] in used:
+                    continue
+
+                if not path or nums[i] >= path[-1]:
+                    used.add(nums[i])
+                    backtrack(i + 1, path + [nums[i]])
+
+        backtrack(0, [])
+        return result
