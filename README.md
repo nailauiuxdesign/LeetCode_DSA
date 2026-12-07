@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0438-find-all-anagrams-in-a-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0454-4sum-ii) |
+| [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [496-next-greater-element-i](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0500-keyboard-row) |
 | [0508-most-frequent-subtree-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0508-most-frequent-subtree-sum) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [494-target-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/494-target-sum) |
 | [0495-teemo-attacking](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0495-teemo-attacking) |
 | [496-next-greater-element-i](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/496-next-greater-element-i) |
@@ -575,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0461-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0461-hamming-distance) |
 | [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 | [0476-number-complement](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0476-number-complement) |
+| [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -1378,6 +1381,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0301-remove-invalid-parentheses](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0301-remove-invalid-parentheses) |
 | [0306-additive-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0306-additive-number) |
 | [0401-binary-watch](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0401-binary-watch) |
+| [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [494-target-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/494-target-sum) |
 ## Queue
 |  |
