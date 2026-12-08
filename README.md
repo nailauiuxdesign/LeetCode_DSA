@@ -380,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [494-target-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/494-target-sum) |
 | [0495-teemo-attacking](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0495-teemo-attacking) |
@@ -531,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0415-add-strings](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0441-arranging-coins) |
 | [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
+| [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [0492-construct-the-rectangle](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0492-construct-the-rectangle) |
 | [504-base-7](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/504-base-7) |
 | [0507-perfect-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0507-perfect-number) |
@@ -819,6 +821,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0467-unique-substrings-in-wraparound-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0474-ones-and-zeroes) |
+| [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [494-target-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/494-target-sum) |
 | [516-longest-palindromic-subsequence](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/516-longest-palindromic-subsequence) |
 | [646-maximum-length-of-pair-chain](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/646-maximum-length-of-pair-chain) |
@@ -1120,6 +1123,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0326-power-of-three](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0394-decode-string) |
+| [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [1013-fibonacci-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1013-fibonacci-number) |
 ## Memoization
 |  |
@@ -1526,11 +1530,13 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0292-nim-game) |
+| [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0292-nim-game) |
 | [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
+| [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 ## Nim Game
 |  |
 | ------- |
@@ -1586,4 +1592,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
