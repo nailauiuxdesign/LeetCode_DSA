@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0438-find-all-anagrams-in-a-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0454-4sum-ii) |
+| [0457-circular-array-loop](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0457-circular-array-loop) |
 | [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [496-next-greater-element-i](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0500-keyboard-row) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0454-4sum-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0454-4sum-ii) |
 | [455-assign-cookies](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/455-assign-cookies) |
 | [0456-132-pattern](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0456-132-pattern) |
+| [0457-circular-array-loop](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0457-circular-array-loop) |
 | [0463-island-perimeter](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0474-ones-and-zeroes) |
@@ -714,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [392-is-subsequence](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/392-is-subsequence) |
 | [443-string-compression](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/443-string-compression) |
 | [455-assign-cookies](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/455-assign-cookies) |
+| [0457-circular-array-loop](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0457-circular-array-loop) |
 | [0466-count-the-repetitions](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0466-count-the-repetitions) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0541-reverse-string-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0541-reverse-string-ii) |
@@ -1596,4 +1599,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0457-circular-array-loop](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0457-circular-array-loop) |
 <!---LeetCode Topics End-->
