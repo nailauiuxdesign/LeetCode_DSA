@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0219-contains-duplicate-ii](https://github.com/nailauiuxdesign/LeetCode_DSA/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0229-majority-element-ii) |
 | [242-valid-anagram](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0264-ugly-number-ii) |
 | [268-missing-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/268-missing-number) |
 | [347-top-k-frequent-elements](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/347-top-k-frequent-elements) |
 | [349-intersection-of-two-arrays](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/349-intersection-of-two-arrays) |
@@ -516,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0241-different-ways-to-add-parentheses](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0264-ugly-number-ii) |
 | [268-missing-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0273-integer-to-english-words) |
 | [0279-perfect-squares](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0279-perfect-squares) |
@@ -807,6 +809,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0221-maximal-square](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0221-maximal-square) |
 | [0233-number-of-digit-one](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0264-ugly-number-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -1169,6 +1172,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [215-kth-largest-element-in-an-array](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0218-the-skyline-problem) |
 | [239-sliding-window-maximum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0264-ugly-number-ii) |
 | [295-find-median-from-data-stream](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/295-find-median-from-data-stream) |
 | [347-top-k-frequent-elements](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0373-find-k-pairs-with-smallest-sums) |
