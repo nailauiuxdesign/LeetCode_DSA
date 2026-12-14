@@ -383,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0463-island-perimeter](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0474-ones-and-zeroes) |
+| [0477-total-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0477-total-hamming-distance) |
 | [0485-max-consecutive-ones](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
@@ -538,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0415-add-strings](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0441-arranging-coins) |
 | [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
+| [0477-total-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0477-total-hamming-distance) |
 | [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [0492-construct-the-rectangle](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0492-construct-the-rectangle) |
 | [504-base-7](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/504-base-7) |
@@ -585,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0461-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0461-hamming-distance) |
 | [0464-can-i-win](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0464-can-i-win) |
 | [0476-number-complement](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0476-number-complement) |
+| [0477-total-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0477-total-hamming-distance) |
 | [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1483-kth-ancestor-of-a-tree-node) |
