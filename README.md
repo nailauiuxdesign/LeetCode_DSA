@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0467-unique-substrings-in-wraparound-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0474-ones-and-zeroes) |
+| [0481-magical-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0500-keyboard-row) |
 | [504-base-7](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/504-base-7) |
@@ -725,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [455-assign-cookies](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0457-circular-array-loop) |
 | [0466-count-the-repetitions](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0466-count-the-repetitions) |
+| [0481-magical-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0481-magical-string) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0541-reverse-string-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
