@@ -931,6 +931,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [297-serialize-and-deserialize-binary-tree](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/297-serialize-and-deserialize-binary-tree) |
 | [0341-flatten-nested-list-iterator](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0341-flatten-nested-list-iterator) |
 | [0404-sum-of-left-leaves](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0404-sum-of-left-leaves) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0437-path-sum-iii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0437-path-sum-iii) |
 | [450-delete-node-in-a-bst](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/450-delete-node-in-a-bst) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -1100,6 +1101,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [322-coin-change](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0463-island-perimeter](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0463-island-perimeter) |
 | [513-find-bottom-left-tree-value](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0515-find-largest-value-in-each-tree-row) |
