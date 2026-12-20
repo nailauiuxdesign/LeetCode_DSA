@@ -392,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [494-target-sum](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/494-target-sum) |
 | [0495-teemo-attacking](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0495-teemo-attacking) |
 | [496-next-greater-element-i](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/496-next-greater-element-i) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0500-keyboard-row](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0500-keyboard-row) |
 | [503-next-greater-element-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0506-relative-ranks) |
@@ -545,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0477-total-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0477-total-hamming-distance) |
 | [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [0492-construct-the-rectangle](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0492-construct-the-rectangle) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [504-base-7](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/504-base-7) |
 | [0507-perfect-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0507-perfect-number) |
 | [0528-random-pick-with-weight](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0528-random-pick-with-weight) |
@@ -623,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0400-nth-digit](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0456-132-pattern) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0528-random-pick-with-weight](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0528-random-pick-with-weight) |
 | [540-single-element-in-a-sorted-array](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/540-single-element-in-a-sorted-array) |
 | [704-binary-search](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/704-binary-search) |
@@ -1272,6 +1275,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [238-product-of-array-except-self](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/238-product-of-array-except-self) |
 | [238-product-of-array-except-self](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/238-product-of-array-except-self) |
 | [0304-range-sum-query-2d-immutable](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0304-range-sum-query-2d-immutable) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0528-random-pick-with-weight](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0528-random-pick-with-weight) |
 | [560-subarray-sum-equals-k](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/nailauiuxdesign/LeetCode_DSA/tree/master/0724-find-pivot-index) |
@@ -1482,6 +1486,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0382-linked-list-random-node](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0398-random-pick-index) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [528-random-pick-with-weight](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/528-random-pick-with-weight) |
 ## Ordered Set
 |  |
@@ -1489,6 +1494,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0218-the-skyline-problem](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0220-contains-duplicate-iii) |
 | [0456-132-pattern](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0456-132-pattern) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [2336-smallest-number-in-infinite-set](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/2336-smallest-number-in-infinite-set) |
 ## Sweep Line
 |  |
@@ -1601,6 +1607,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0382-linked-list-random-node](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0382-linked-list-random-node) |
 | [0398-random-pick-index](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0398-random-pick-index) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Sqrt Decomposition
 |  |
 | ------- |
