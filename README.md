@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0457-circular-array-loop) |
+| [0480-sliding-window-median](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0480-sliding-window-median) |
 | [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
 | [496-next-greater-element-i](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0500-keyboard-row) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0472-concatenated-words](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0474-ones-and-zeroes) |
 | [0477-total-hamming-distance](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0477-total-hamming-distance) |
+| [0480-sliding-window-median](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0480-sliding-window-median) |
 | [0485-max-consecutive-ones](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0491-non-decreasing-subsequences) |
@@ -774,6 +776,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [424-longest-repeating-character-replacement](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0480-sliding-window-median](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0480-sliding-window-median) |
 | [567-permutation-in-string](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/567-permutation-in-string) |
 | [632-smallest-range-covering-elements-from-k-lists](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/632-smallest-range-covering-elements-from-k-lists) |
 | [643-maximum-average-subarray-i](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/643-maximum-average-subarray-i) |
@@ -1192,6 +1195,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [347-top-k-frequent-elements](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [378-kth-smallest-element-in-a-sorted-matrix](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/378-kth-smallest-element-in-a-sorted-matrix) |
+| [0480-sliding-window-median](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0480-sliding-window-median) |
 | [0506-relative-ranks](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0621-task-scheduler) |
 | [632-smallest-range-covering-elements-from-k-lists](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/632-smallest-range-covering-elements-from-k-lists) |
@@ -1628,4 +1632,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0457-circular-array-loop](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0457-circular-array-loop) |
+## Treap
+|  |
+| ------- |
+| [0480-sliding-window-median](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0480-sliding-window-median) |
 <!---LeetCode Topics End-->
