@@ -559,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0507-perfect-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0507-perfect-number) |
 | [0528-random-pick-with-weight](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0528-random-pick-with-weight) |
 | [0592-fraction-addition-and-subtraction](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0592-fraction-addition-and-subtraction) |
+| [0593-valid-square](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0593-valid-square) |
 | [0598-range-addition-ii](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0598-range-addition-ii) |
 | [973-k-closest-points-to-origin](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/973-k-closest-points-to-origin) |
 | [1013-fibonacci-number](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1013-fibonacci-number) |
@@ -1397,6 +1398,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0223-rectangle-area) |
+| [0593-valid-square](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/0593-valid-square) |
 | [973-k-closest-points-to-origin](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/973-k-closest-points-to-origin) |
 | [1014-k-closest-points-to-origin](https://github.com/nailauiuxdesign/DSA_LeetCode/tree/master/1014-k-closest-points-to-origin) |
 ## Merge Sort
